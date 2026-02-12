@@ -2,8 +2,8 @@ name: Refresh Release Notes (idempotent exact match)
 
 on:
   workflow_dispatch: {}
-  schedule:
-    - cron: "0 20 * * *"
+  # schedule:
+  #   - cron: "0 20 * * *"
   release:
     types: [published, edited]
 

@@ -2,8 +2,8 @@ name: Eclipse Source Clean-Ups
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 20 * * *"
+  # schedule:
+  #  - cron: "0 20 * * *"
 
 permissions:
   contents: write
@@ -97,10 +97,10 @@ jobs:
 
           # Java 21
           cleanup_switch_for_instanceof_pattern: false
-  
+
           # Java 16
           cleanup_instanceof: true
- 
+
           # Java 15
           cleanup_stringconcat_to_textblock: true
 

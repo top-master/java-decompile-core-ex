@@ -7,15 +7,15 @@ version: 2
 updates:
   - package-ecosystem: "maven" # See documentation for possible values
     directory: "/" # Location of package manifests
-    schedule:
-      interval: "daily"
-      time: "17:30"
-      timezone: "Europe/Paris"
+    # schedule:
+    #   interval: "daily"
+    #   time: "17:30"
+    #   timezone: "Europe/Paris"
     open-pull-requests-limit: 30
   - package-ecosystem: "github-actions"
     directory: "/" # Location of GitHub Actions workflows
-    schedule:
-      interval: "daily"
-      time: "17:30"
-      timezone: "Europe/Paris"
+    # schedule:
+    #   interval: "daily"
+    #   time: "17:30"
+    #   timezone: "Europe/Paris"
     open-pull-requests-limit: 30
